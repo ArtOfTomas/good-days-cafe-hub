@@ -1,0 +1,818 @@
+{
+  "meta": {
+    "documentTitle": "Good Days Play Cafe — Client Growth Hub",
+    "hubName": "Client Growth Hub",
+    "seoReportTitle": "Local SEO & AI Visibility Growth Brief",
+    "brandReportTitle": "Brand Book & Social Playbook",
+    "agencyName": "Local SEO & Brand Growth Hub",
+    "agencyTagline": "Tempe & Inner West Growth Portal",
+    "preparedForLabel": "Prepared exclusively for",
+    "footerText": "Local SEO & Brand Growth Hub — Prepared for Good Days Play Cafe",
+    "brandFooterText": "Local SEO & Brand Growth Hub · Prepared for Good Days Play Cafe",
+    "confidentialNote": "Private Client Hub · Verified BrightLocal Audit & Brand Guidelines"
+  },
+  "client": {
+    "name": "Good Days Play Cafe (Good Days Cafe)",
+    "shortName": "Good Days Play Cafe",
+    "category": "Montessori-Inspired Play Cafe (Ages 0–6) & Inner West Family Cafe",
+    "address": "880 Princes Hwy, Tempe NSW 2044",
+    "suburb": "Tempe NSW 2044",
+    "phone": "(02) 7813 7571",
+    "phoneHref": "tel:+61278137571",
+    "email": "info@gooddaysplaycafe.com.au",
+    "websiteUrl": "https://gooddaysplaycafe.com.au/",
+    "websiteDisplay": "gooddaysplaycafe.com.au",
+    "instagram": "@gooddays_playcafe",
+    "instagramUrl": "https://www.instagram.com/gooddays_playcafe/",
+    "reviewsBadge": "4.4★ (240 reviews in Grid) · 5.0★ Profile Highlight",
+    "rating": 4.4,
+    "reviewCount": 240,
+    "loomEmbedUrl": ""
+  },
+  "scorecard": {
+    "sectionTitle": "Executive Visibility Scorecard",
+    "sectionSubtitle": "Where Good Days Play Cafe stands today (X), what top Inner West Maps rivals achieve (Z), and our 90-day growth target (Y).",
+    "current": {
+      "label": "Current Location Score",
+      "code": "X",
+      "score": 51,
+      "displayScore": "51",
+      "maxScore": 100,
+      "status": "warning",
+      "badge": "Foundation 45 / 100 · Visibility 57 / 100",
+      "summary": "Strong local Maps foundation (84/100) and Technical Health (90/100) are held back by 0/100 organic indexing, 49 unlinked menu pages, and 5/100 core citations."
+    },
+    "benchmark": {
+      "label": "Local Competitor Benchmark",
+      "code": "Z",
+      "displayScore": "#1.1–#3.0",
+      "unitLabel": "Avg. Rank",
+      "status": "neutral",
+      "badge": "Top Maps Rivals Avg. Rank",
+      "summary": "Leading Inner West play cafes (Miniversal Kids Cafe #1.1, Twinkle Kids Cafe #2.8, Vitaland Kids Cafe Alexandria #3.0) hold wide-radius Top-3 Map Pack coverage."
+    },
+    "target": {
+      "label": "90-Day Target Score",
+      "code": "Y",
+      "score": 75,
+      "displayScore": "75+",
+      "maxScore": 100,
+      "status": "target",
+      "badge": "25%+ Top-3 Map Share & 70+ AI Visibility",
+      "summary": "Close technical, menu-linking, citation, and GBP category gaps to lift overall Location Score to 75+, expand Top-3 Map Share past 25%, and scale Local AI Visibility to 70+."
+    },
+    "metrics": [
+      {
+        "name": "Overall Location Score",
+        "currentValue": 51,
+        "currentDisplay": "51 / 100",
+        "sublabel": "Foundation 45 / 100 · Visibility 57 / 100",
+        "benchmarkDisplay": "Inner West Play & Family Leaders",
+        "targetDisplay": "75+ / 100",
+        "status": "warning"
+      },
+      {
+        "name": "Foundation Score",
+        "currentValue": 45,
+        "currentDisplay": "45 / 100",
+        "sublabel": "Website 35 · GBP 57 · Citations 44",
+        "benchmarkDisplay": "Strong site links, GBP & citations",
+        "targetDisplay": "80+ / 100",
+        "status": "warning"
+      },
+      {
+        "name": "Google Maps Visibility",
+        "currentValue": 84,
+        "currentDisplay": "84 / 100",
+        "sublabel": "6% Top-3 Share · #24.7 Avg Rank",
+        "benchmarkDisplay": "Avg Rank #1.1–#13.8",
+        "targetDisplay": "25%+ Top-3 Share",
+        "status": "good"
+      },
+      {
+        "name": "Organic Search Visibility",
+        "currentValue": 0,
+        "currentDisplay": "0 / 100",
+        "sublabel": "49 menu pages unlinked from home",
+        "benchmarkDisplay": "Indexed commercial & menu pages",
+        "targetDisplay": "Active Top-10 rankings",
+        "status": "critical"
+      },
+      {
+        "name": "Local AI Visibility",
+        "currentValue": 46,
+        "currentDisplay": "46 / 100",
+        "sublabel": "56% Mention Rate · #1.7 Avg Pos · 15% SoV",
+        "benchmarkDisplay": "Reborn Cafe Marrickville (14), Miniversal (13), Tempe Corner (11)",
+        "targetDisplay": "70+ / 100",
+        "status": "warning"
+      },
+      {
+        "name": "Domain Authority & Backlinks",
+        "currentValue": 13,
+        "currentDisplay": "DA 13 (121 backlinks)",
+        "sublabel": "Solid base ready to grow into Inner West media & family directories",
+        "benchmarkDisplay": "DA 3–37 (2–827 links)",
+        "targetDisplay": "DA 20+ (160+ quality links)",
+        "status": "warning"
+      }
+    ]
+  },
+  "visualProof": {
+    "sectionTitle": "Visual Proof: Tempe Search Grid & Local AI Visibility",
+    "sectionSubtitle": "BrightLocal geo-grid reach around 880 Princes Hwy, Tempe compared alongside Local AI prompt performance and top Maps competitors.",
+    "heatmap": {
+      "title": "Google Maps Local Search Grid",
+      "imagePath": "/heatmap.png",
+      "queryLabel": "BrightLocal Local Search Grid — Tempe, Inner West & Southern Suburbs",
+      "top3Share": "6%",
+      "avgRank": "#24.7",
+      "gridCenter": "880 Princes Hwy, Tempe NSW 2044",
+      "captionTitle": "Strong Core Near Tempe, Steep Drop-Off Beyond Adjacent Suburbs",
+      "caption": "Ranks #2–#3 near Tempe/Wolli Creek/St Peters, then drops to #13–#46 across wider Inner West and southern suburbs."
+    },
+    "aiVisibility": {
+      "title": "Local AI Visibility Breakdown",
+      "subNote": "Overall AI Score 45.9 (displayed as 46/100) · Non-branded AI Visibility 40.38 at 50% mention rate.",
+      "kpis": [
+        {
+          "label": "AI Score",
+          "value": "46/100",
+          "tone": "amber"
+        },
+        {
+          "label": "Mention Rate",
+          "value": "56%",
+          "tone": "emerald"
+        },
+        {
+          "label": "Share of Voice",
+          "value": "15%",
+          "tone": "amber"
+        },
+        {
+          "label": "Avg Position",
+          "value": "#1.7",
+          "tone": "emerald"
+        }
+      ],
+      "promptWinsTitle": "Strong Local Prompt Wins",
+      "promptWins": [
+        {
+          "prompt": "kid friendly cafe with good coffee and brunch in tempe",
+          "score": "93/100"
+        },
+        {
+          "prompt": "midweek playdate spot for mums with toddlers near tempe",
+          "score": "91/100"
+        },
+        {
+          "prompt": "calm montessori play cafe near tempe nsw",
+          "score": "83/100"
+        }
+      ],
+      "promptGap": {
+        "title": "Unbranded Breakfast, Coffee & Sit-Down Gaps",
+        "scoreRange": "0–50/100",
+        "detail": "Non-branded visibility sits at 40.38 (50% mentions). Linking the 49 menu pages and adding dedicated play, brunch, dinner, and party landing paths closes unbranded discovery gaps."
+      },
+      "summaryNote": "When AI assistants mention Good Days Play Cafe, they rank you #1.7 on average. Local AI citation benchmark leaders include Reborn Cafe Marrickville (14), Miniversal (13), and Tempe Corner (11)."
+    },
+    "competitors": {
+      "title": "Local Competitors List (BrightLocal Maps Competitors)",
+      "subtitle": "Direct Inner West & Sydney play cafe rivals ranked by BrightLocal Local Search Grid Average Rank.",
+      "items": [
+        {
+          "rankIndex": 1,
+          "name": "Miniversal Kids Cafe",
+          "avgRank": "#1.1",
+          "rating": "4.5★",
+          "reviews": "267 reviews",
+          "da": "DA 20",
+          "links": "300 links",
+          "isClient": false
+        },
+        {
+          "rankIndex": 2,
+          "name": "Twinkle Kids Cafe",
+          "avgRank": "#2.8",
+          "rating": "3.8★",
+          "reviews": "305 reviews",
+          "da": "DA 9",
+          "links": "32 links",
+          "isClient": false
+        },
+        {
+          "rankIndex": 3,
+          "name": "Vitaland Kids Cafe Alexandria",
+          "avgRank": "#3.0",
+          "rating": "4.3★",
+          "reviews": "448 reviews",
+          "da": "DA 14",
+          "links": "191 links",
+          "isClient": false
+        },
+        {
+          "rankIndex": 4,
+          "name": "Babyccino Kids Cafe",
+          "avgRank": "#7.1",
+          "rating": "4.8★",
+          "reviews": "170 reviews",
+          "da": "DA 10",
+          "links": "17 links",
+          "isClient": false
+        },
+        {
+          "rankIndex": 5,
+          "name": "Kidsday Premium Kids Cafe",
+          "avgRank": "#8.6",
+          "rating": "4.4★",
+          "reviews": "406 reviews",
+          "da": "DA 14",
+          "links": "17 links",
+          "isClient": false
+        },
+        {
+          "rankIndex": 6,
+          "name": "Good Days Cafe",
+          "avgRank": "#24.7",
+          "rating": "4.4★",
+          "reviews": "240 reviews",
+          "da": "DA 13",
+          "links": "121 links",
+          "isClient": true
+        }
+      ]
+    }
+  },
+  "diagnosticAudit": {
+    "sectionTitle": "Diagnostic Audit: Priority Growth Bottlenecks",
+    "sectionSubtitle": "Six verified audit pillars from BrightLocal and operational alignment checks. Fixing page linking, citations, GBP categories, and site accuracy unlocks immediate local demand.",
+    "urgentQuickWin": {
+      "badge": "Urgent Quick Win · Week 1 Priority",
+      "title": "Unlinked Menu Pages, GBP Category & Operational Alignment",
+      "description": "BrightLocal flags missing meta descriptions, no direct homepage links to the 49 menu pages, and adding \"Children's cafe\" category alignment—paired with confirming exact afternoon play session vs. 2:30 PM / 3:00 PM closing and kitchen/coffee cut-off, updating stale November event promos, and adding the Facebook link in the website footer.",
+      "impact": "Unlocks crawlable menu indexing, accurate Google Maps categorization, and consistent family booking information"
+    },
+    "categories": [
+      {
+        "id": "page-optimization",
+        "name": "Page Optimization",
+        "score": 2,
+        "displayScore": "2",
+        "scoreUnit": "/100",
+        "scoreCaption": "Audit Score",
+        "status": "Critical Gap",
+        "severity": "critical",
+        "rootCause": "Missing meta descriptions and direct homepage links to the 49 menu pages; overall Website & Content at 35/100 (Keyword coverage 22/100, Local intent 28/100, Technical health 90/100, Conversion UX 85/100).",
+        "action": "Write unique meta descriptions on core templates and add direct internal navigation links from the homepage to the 49 menu pages and key play/party offerings."
+      },
+      {
+        "id": "core-citations-nap",
+        "name": "Core Citations & NAP",
+        "score": 5,
+        "displayScore": "5",
+        "scoreUnit": "/100",
+        "scoreCaption": "Core Coverage · 83/100 NAP Consistency",
+        "secondaryMetric": "83 / 100 NAP Consistency",
+        "status": "Critical Gap",
+        "severity": "critical",
+        "rootCause": "Overall Citations 44/100; expand directory coverage while keeping 880 Princes Hwy, Tempe NSW 2044 and (02) 7813 7571 consistent.",
+        "action": "Build verified Australian local, hospitality, and family directory listings using locked NAP formatting (880 Princes Hwy, Tempe NSW 2044 | (02) 7813 7571)."
+      },
+      {
+        "id": "gbp-category-services",
+        "name": "GBP Category & Services",
+        "score": 30,
+        "displayScore": "30",
+        "scoreUnit": "/100",
+        "scoreCaption": "Category/Service Accuracy",
+        "status": "High Priority",
+        "severity": "warning",
+        "rootCause": "Overall GBP 57/100 (Activity 100/100, Conversion tracking 50/100, Completeness 60/100, NAP alignment 55/100); add \"Children's cafe\" and structured play/party/menu details.",
+        "action": "Add \"Children's cafe\" category alignment in Google Business Profile, populate structured services for play sessions, brunch, dinners, and parties, and add UTM tracking to GBP links."
+      },
+      {
+        "id": "non-branded-ai-discovery",
+        "name": "Non-Branded & AI Discovery",
+        "score": 46,
+        "displayScore": "46",
+        "scoreUnit": "/100",
+        "scoreCaption": "AI Score",
+        "status": "High Priority",
+        "severity": "warning",
+        "rootCause": "Non-branded visibility is 40.38 (50% mentions) and Organic is 0/100; build dedicated landing paths for play sessions, brunch, family dinners, and birthday parties.",
+        "action": "Publish structured landing pages with clear hours, session windows, pricing, and FAQ schema so Google Search and AI assistants surface Good Days for unbranded Inner West cafe queries."
+      },
+      {
+        "id": "operational-site-alignment",
+        "name": "Operational & Site Alignment",
+        "score": null,
+        "displayScore": "Action Required",
+        "scoreUnit": "",
+        "scoreCaption": "Website & Listing Sync",
+        "status": "High Priority",
+        "severity": "warning",
+        "rootCause": "Clarify afternoon session (1–3 PM) vs. 2:30 PM closing / 2:00 PM kitchen close, replace stale November event promos, and link Facebook in the footer.",
+        "action": "Confirm exact daytime closing and afternoon session cut-off rules, publish updated Dec/Jan event schedules, and connect the Facebook page in the website footer."
+      },
+      {
+        "id": "technical-health-reviews",
+        "name": "Technical Health & Reviews",
+        "score": 90,
+        "displayScore": "90",
+        "scoreUnit": "/100",
+        "scoreCaption": "Technical Health · 4.4★ / 240 Reviews",
+        "secondaryMetric": "4.4★ / 240 Reviews",
+        "status": "Strong Base",
+        "severity": "strong",
+        "rootCause": "Solid site speed/health and strong local sentiment; steady review velocity supports lifting rating toward 4.8★–4.9★.",
+        "action": "Maintain fast technical health while adding LocalBusiness and FAQ schema, and run a gentle post-visit review invitation flow for happy playdate, brunch, and party families."
+      }
+    ]
+  },
+  "strategy": {
+    "sectionTitle": "90-Day Growth & GEO Strategy Explorer",
+    "sectionSubtitle": "Verified money-page architecture, Inner West and southern suburbs catchment map, and month-by-month execution plan.",
+    "moneyPages": [
+      {
+        "priority": "P1",
+        "priorityRank": 1,
+        "service": "Play Cafe Tempe & Montessori Play (0–6 yrs)",
+        "primaryKeyword": "montessori play cafe tempe",
+        "secondaryKeywords": [
+          "play cafe tempe",
+          "toddler play cafe inner west",
+          "calm play cafe ages 0–6"
+        ],
+        "verifiedNote": "83–91/100 on core local AI prompts",
+        "targetUrl": "/"
+      },
+      {
+        "priority": "P1",
+        "priorityRank": 2,
+        "service": "Kids Birthday Parties & Private Venue Hire",
+        "primaryKeyword": "kids birthday party venue tempe",
+        "secondaryKeywords": [
+          "private venue hire play cafe",
+          "toddler birthday party inner west",
+          "kids party cafe tempe"
+        ],
+        "verifiedNote": "High-value dedicated commercial page",
+        "targetUrl": "/parties or /venue-hire"
+      },
+      {
+        "priority": "P1",
+        "priorityRank": 3,
+        "service": "All-Day Brunch, Shizuoka Matcha & Kids Meals",
+        "primaryKeyword": "kid friendly brunch cafe tempe",
+        "secondaryKeywords": [
+          "shizuoka matcha tempe",
+          "family cafe good coffee tempe",
+          "kids meals inner west cafe"
+        ],
+        "verifiedNote": "93/100 brunch AI · link 49 menu pages",
+        "targetUrl": "/menu"
+      },
+      {
+        "priority": "P2",
+        "priorityRank": 4,
+        "service": "Friday & Saturday Family Dinners",
+        "primaryKeyword": "family dinner cafe tempe",
+        "secondaryKeywords": [
+          "kid friendly dinner inner west",
+          "friday family dinner tempe",
+          "saturday family dining tempe"
+        ],
+        "verifiedNote": "Unbranded sit-down dinner discovery gap",
+        "targetUrl": "/menu or /dinner"
+      },
+      {
+        "priority": "P2",
+        "priorityRank": 5,
+        "service": "Mon–Thu Bring Your Friends Play Offer",
+        "primaryKeyword": "midweek playdate cafe tempe",
+        "secondaryKeywords": [
+          "bring 2 friends kids play free",
+          "mums group cafe inner west",
+          "2 hour play sessions tempe"
+        ],
+        "verifiedNote": "91/100 midweek playdate AI prompt",
+        "targetUrl": "/play-sessions"
+      }
+    ],
+    "targetLocations": [
+      {
+        "tier": "Tier 1 · Immediate Tempe Core",
+        "badgeColor": "emerald",
+        "radiusNote": "Current #2–#3 Map Pack strength — protect and consolidate Top-3 pins.",
+        "suburbs": [
+          { "name": "Tempe", "postcode": "2044" },
+          { "name": "St Peters", "postcode": "2044" },
+          { "name": "Wolli Creek", "postcode": "2205" }
+        ]
+      },
+      {
+        "tier": "Tier 2 · Inner West Family Catchment",
+        "badgeColor": "slate",
+        "radiusNote": "Priority expansion ring for brunch, Montessori playdates, and birthday enquiries.",
+        "suburbs": [
+          { "name": "Marrickville", "postcode": "2204" },
+          { "name": "Dulwich Hill", "postcode": "2203" }
+        ]
+      },
+      {
+        "tier": "Tier 3 · Bayside & Southern Suburbs Ring",
+        "badgeColor": "amber",
+        "radiusNote": "Recover #13–#46 drop-off across Princes Hwy south corridor.",
+        "suburbs": [
+          { "name": "Arncliffe / Banksia", "postcode": "2205" },
+          { "name": "Rockdale / Kogarah", "postcode": "2216–2217" }
+        ]
+      }
+    ],
+    "roadmap": [
+      {
+        "month": "Month 1",
+        "phaseTitle": "Operational Sync, Menu Linking & GBP Foundations",
+        "outcome": "Eliminate crawl dead-ends on the 49 menu pages, lock accurate trading/session details, and establish GBP category alignment.",
+        "technicalTasks": [
+          "Confirm exact afternoon play session (1–3 PM) vs. 2:30 PM closing & 2:00 PM kitchen/coffee cut-off times plus Dec/Jan event schedule",
+          "Add Facebook link in the website footer and confirm Meta access for unified publishing",
+          "Add unique meta descriptions and direct homepage links to the 49 menu pages",
+          "Add \"Children's cafe\" GBP category alignment and deploy LocalBusiness & FAQ schema"
+        ],
+        "contentAiTasks": [
+          "Replace stale November event promos with live seasonal, dinner, and play-session messaging",
+          "Structure homepage copy around Tempe Montessori play (ages 0–6), proper brunch, Shizuoka matcha, and family dinners",
+          "Implement UTM conversion tracking on GBP website and booking links"
+        ]
+      },
+      {
+        "month": "Month 2",
+        "phaseTitle": "Inner West Landing Paths, Citations & Review Velocity",
+        "outcome": "Expand organic rankings beyond branded terms, strengthen NAP authority, and accelerate 5-star review momentum.",
+        "technicalTasks": [
+          "Build core Australian local, dining, and family directory citations keeping 880 Princes Hwy, Tempe NSW 2044 and (02) 7813 7571 consistent",
+          "Connect internal hub links from the homepage and menu into play sessions, dinners, and party hire paths",
+          "Publish structured GBP services and weekly local updates highlighting Mon–Thu offers and Fri–Sat dinners"
+        ],
+        "contentAiTasks": [
+          "Expand Inner West local, kids birthday party (/parties or /venue-hire), and Friday–Saturday family dinner landing content",
+          "Build natural FAQ blocks answering entry rates, session windows, brunch menu, and parking/access near Tempe",
+          "Launch a steady, frictionless review velocity flow to lift Google rating from 4.4★ toward 4.8★–4.9★"
+        ]
+      },
+      {
+        "month": "Month 3",
+        "phaseTitle": "Tempe & Inner West Grid Re-Scan & 90-Day Review",
+        "outcome": "Verify progress toward 75+ Location Score, 25%+ Top-3 Map Share, and 70+ Local AI Visibility.",
+        "technicalTasks": [
+          "Re-run BrightLocal Google Maps Local Search Grid across Tempe, Inner West, and southern suburbs",
+          "Audit backlink & Domain Authority progress toward DA 20+ (160+ quality links)",
+          "Review GBP and website conversion action tracking across calls, bookings, and enquiry forms"
+        ],
+        "contentAiTasks": [
+          "Re-run Local AI visibility scans tracking unbranded breakfast, coffee, dinner, and playdate prompts",
+          "Refine lagging catchment suburbs (Marrickville, Dulwich Hill, Arncliffe/Banksia, Rockdale/Kogarah)",
+          "Deliver 90-day Executive Performance Review comparing Day-1 vs. Day-90 Grid, Organic, and AI benchmarks"
+        ]
+      }
+    ]
+  },
+  "monthlyKpis": {
+    "sectionTitle": "Monthly KPI Scorecard — How We Measure Success Every 30 Days",
+    "sectionSubtitle": "Clear monthly accountability across Google Maps reach, Local AI visibility, direct enquiries, reputation, and tracked conversions.",
+    "tiles": [
+      {
+        "label": "Google Maps Top-3 Grid Share",
+        "baseline": "6%",
+        "target": "25%+",
+        "cadence": "30-Day Local Search Grid",
+        "detail": "Expanding Top-3 pins beyond Tempe, Wolli Creek, and St Peters into Inner West and southern suburbs."
+      },
+      {
+        "label": "Local AI & Non-Branded Visibility",
+        "baseline": "46 / 100",
+        "target": "70+ / 100",
+        "cadence": "Monthly AI Prompt Audit",
+        "detail": "Lifting non-branded visibility (40.38) across breakfast, coffee, dinner, playdate, and party prompts."
+      },
+      {
+        "label": "Direct Bookings, Party & Dinner Enquiries",
+        "baseline": "Baseline",
+        "target": "Monthly Growth",
+        "cadence": "Monthly Enquiry Tracking",
+        "detail": "Tracking play-session bookings, Mon–Thu group playdates, Fri–Sat family dinners, and birthday venue hire."
+      },
+      {
+        "label": "Google Rating & Review Growth",
+        "baseline": "4.4★ (240)",
+        "target": "4.8★–4.9★",
+        "cadence": "Monthly Reputation Report",
+        "detail": "Consistent post-visit review velocity reinforcing hospitality, food quality, and calm Montessori play."
+      },
+      {
+        "label": "GBP & Website Conversion Actions",
+        "baseline": "50/100 Tracking",
+        "target": "Full Attribution",
+        "cadence": "Monthly GBP & GA4 Review",
+        "detail": "Calls to (02) 7813 7571, direction requests to 880 Princes Hwy, menu views, and booking clicks."
+      }
+    ]
+  },
+  "brandKit": {
+    "hero": {
+      "eyebrow": "Interactive Brand Book & Social Playbook",
+      "pullQuote": "CALM PLAY. PROPER COFFEE. GOOD DAYS.",
+      "positioning": "Created by a mum for everyone with little ones in their world, Good Days Play Cafe is Tempe's Montessori-inspired play cafe for ages 0-6, pairing calm, open-ended natural timber play with proper Inner West cafe food, Shizuoka matcha, barista coffee, and Friday-Saturday family dinners.",
+      "logoPath": "/brand/logo.png",
+      "logoFallbackPath": "/brand/Logo.jpg",
+      "logoRuleBadge": "Top-Left Logo Margin Rule",
+      "exportButtonLabel": "Export Brand Kit PDF"
+    },
+    "conceptHighlights": [
+      {
+        "title": "Montessori Natural Timber Play (Ages 0-6)",
+        "detail": "Calm, sunlit, open-ended natural timber play designed for ages 0 to 6. Thoughtful, sensory, and grounded, never a noisy plastic playground."
+      },
+      {
+        "title": "Proper Inner West Cafe Food & Drinks",
+        "detail": "All-day brunch, ceremonial Shizuoka matcha, smoothies, barista coffee, and wholesome kids' meals well beyond standard burgers, fries, and toasties."
+      },
+      {
+        "title": "Midweek Playdates, Dinners & Parties",
+        "detail": "Mon-Thu Bring 2+ Friends, Kids Play Free offer, Friday and Saturday Family Dinners, and Birthday Parties / Private Venue Hire."
+      }
+    ],
+    "offersAndSchedule": {
+      "entryRates": [
+        { "label": "Child Entry (Ages 1-6)", "value": "$8 / child" },
+        { "label": "Adult Minimum Spend", "value": "$20 per adult" },
+        { "label": "Session Length", "value": "2-Hour Play Sessions" }
+      ],
+      "playSessions": [
+        { "name": "Morning Session", "time": "8:00 AM - 10:00 AM" },
+        { "name": "Mid-Morning Session", "time": "10:30 AM - 12:30 PM" },
+        { "name": "Afternoon Session", "time": "1:00 PM - 3:00 PM" }
+      ],
+      "tradingHours": [
+        { "days": "Mon - Thu", "hours": "7:00 AM - 2:30 PM" },
+        { "days": "Friday", "hours": "7:00 AM - 2:30 PM & 5:30 PM - 8:30 PM" },
+        { "days": "Saturday", "hours": "7:00 AM - 2:30 PM & 6:00 PM - 9:00 PM" },
+        { "days": "Sunday", "hours": "8:00 AM - 2:30 PM" }
+      ],
+      "daytimeKitchenNote": "Kitchen and coffee close at 2:00 PM during daytime service.",
+      "signatureOffers": [
+        {
+          "badge": "Mon - Thu Offer",
+          "title": "Bring 2+ Friends, Kids Play Free",
+          "description": "Designed for Inner West mums' groups, local playdates, and calm midweek catch-ups over proper brunch and coffee."
+        },
+        {
+          "badge": "Fri & Sat Evenings",
+          "title": "Friday & Saturday Family Dinners",
+          "description": "Relaxed evening dining (Fri 5:30-8:30 PM, Sat 6:00-9:00 PM) where grown-ups enjoy a proper meal while little ones play safely."
+        },
+        {
+          "badge": "Celebrations",
+          "title": "Birthday Parties & Private Venue Hire",
+          "description": "Tailored toddler and preschool celebrations in a warm, natural-timber space with curated catering and stress-free hosting."
+        }
+      ]
+    },
+    "colorSystem": {
+      "sectionTitle": "Brand Colour System",
+      "sectionSubtitle": "Warm, organic tones inspired by natural timber, oat milk, matcha, and sunlit Inner West mornings. Click any swatch to copy its Hex code.",
+      "swatches": [
+        {
+          "name": "Deep Olive Slate",
+          "hex": "#575D4E",
+          "rgb": "87, 93, 78",
+          "cmyk": "6, 0, 16, 64",
+          "usage": "~35%",
+          "usageNumber": 35,
+          "textOnSwatch": "#FFFFFF",
+          "role": "Primary anchor for split photo layouts, bold headlines on Oat Cream and Soft Sage, logo badge ground, and high-contrast CTA pills."
+        },
+        {
+          "name": "Warm Oat Cream",
+          "hex": "#EBE5DC",
+          "rgb": "235, 229, 220",
+          "cmyk": "0, 3, 6, 8",
+          "usage": "~30%",
+          "usageNumber": 30,
+          "textOnSwatch": "#575D4E",
+          "role": "Editorial canvas for framed brunch posts, warm page surfaces, light display lettering on Deep Olive Slate, and soft button fills."
+        },
+        {
+          "name": "Soft Sage Green",
+          "hex": "#C6D0BA",
+          "rgb": "198, 208, 186",
+          "cmyk": "5, 0, 11, 18",
+          "usage": "~20%",
+          "usageNumber": 20,
+          "textOnSwatch": "#575D4E",
+          "role": "Calm split-block promo panels (such as Mon-Thu Kids Play Free), secondary feature cards, and botanical visual balance."
+        },
+        {
+          "name": "Warm Sand",
+          "hex": "#D2BD9D",
+          "rgb": "210, 189, 157",
+          "cmyk": "0, 10, 25, 18",
+          "usage": "~10%",
+          "usageNumber": 10,
+          "textOnSwatch": "#3F4338",
+          "role": "Accent highlight words (such as PLAY.), 5-star review icons, subtle warm divider rules, and seasonal promo callouts."
+        },
+        {
+          "name": "Crisp White",
+          "hex": "#FFFFFF",
+          "rgb": "255, 255, 255",
+          "cmyk": "0, 0, 0, 0",
+          "usage": "~5%",
+          "usageNumber": 5,
+          "textOnSwatch": "#575D4E",
+          "role": "Clean subhead copy on Deep Olive Slate, crisp pill badges over Soft Sage, and uncluttered breathing space."
+        }
+      ]
+    },
+    "typography": {
+      "sectionTitle": "Typography Specimens & Visual Standards",
+      "sectionSubtitle": "Rounded, welcoming display letterforms paired with clean geometric sans-serif hierarchy for effortless readability across mobile feeds and print.",
+      "specimens": [
+        {
+          "role": "Display Headlines & Wordmark Spirit",
+          "fontName": "Fredoka / Chewy",
+          "fontClass": "font-brand-display",
+          "secondaryClass": "font-brand-script",
+          "weights": "Fredoka 600-700 (Primary Display) · Chewy 400 (Playful Wordmark Accent)",
+          "sampleHeadline": "EAT. LAUGH. PLAY.",
+          "sampleAlt": "Proper cafe food. Calm Montessori play.",
+          "usageNotes": "Use all-caps with tight, friendly rhythm for 2 to 4 word hero statements on split panels and framed brunch cards. Keep lines short and punchy."
+        },
+        {
+          "role": "Body Copy, Session Details & CTA Pills",
+          "fontName": "Montserrat",
+          "fontClass": "font-brand-body",
+          "weights": "Medium 500 · SemiBold 600 · Bold 700 · ExtraBold 800",
+          "sampleHeadline": "Wholesome brunch for grown-ups & little ones.",
+          "sampleCta": "BOOK A SESSION · TEMPE",
+          "usageNotes": "Use SemiBold for warm subheads and Bold/ExtraBold tracked uppercase inside rounded pill buttons and section tags."
+        }
+      ],
+      "productionRules": [
+        {
+          "title": "Zero Flat Text-Only Cards",
+          "detail": "Every single feed post must be anchored by real, sunlit Good Days photography (timber play zone, brunch dishes, matcha, coffee, or warm cafe moments). Never publish plain text-only tiles."
+        },
+        {
+          "title": "No Duplicate Hero Shots Per Batch",
+          "detail": "Every post within a monthly content batch must use a distinct hero photograph so the Instagram grid feels fresh, varied, and genuine."
+        },
+        {
+          "title": "Top-Left Logo Margin Rule",
+          "detail": "Anchor the rounded Good Days Cafe logo lockup consistently in the top-left corner with generous, even margin away from frame edges and never overlap key food or play subjects."
+        },
+        {
+          "title": "Child-Privacy Photography Rule",
+          "detail": "Keep every child photo natural and privacy-first by favouring candid over-the-shoulder, back-of-head, or side-profile angles rather than close-up child faces."
+        },
+        {
+          "title": "Zero Em-Dashes in Copy",
+          "detail": "Write warm, natural sentences using periods, commas, colons, or simple hyphens. Never use em-dashes in social captions, graphic overlays, or menu promos."
+        }
+      ]
+    },
+    "socialShowcase": {
+      "sectionTitle": "Live Social Showcase & 5 Layout Archetypes",
+      "sectionSubtitle": "Approved visual templates built for Instagram and Facebook, anchored in real venue photography and our five-colour organic palette.",
+      "posts": [
+        {
+          "id": "post-1",
+          "imagePath": "/brand/post-1.png",
+          "archetypeNumber": "01",
+          "archetype": "Sunlit Photo + Olive Slate Split",
+          "title": "Eat. Laugh. Play. (Montessori Play Hero)",
+          "captionNote": "Sunlit timber slide and sensory wall paired with a Deep Olive Slate lower split, Warm Sand highlight word, and Warm Oat Cream CTA pill."
+        },
+        {
+          "id": "post-2",
+          "imagePath": "/brand/post-2.png",
+          "archetypeNumber": "03",
+          "archetype": "Warm Oat Cream Framed Editorial",
+          "title": "All-Day Brunch (Proper Cafe Food)",
+          "captionNote": "Rounded editorial food frame on Warm Oat Cream with circular top-left logo lockup, uppercase category tag, and Deep Olive website pill."
+        },
+        {
+          "id": "post-3",
+          "imagePath": "/brand/post-3.png",
+          "archetypeNumber": "02",
+          "archetype": "Soft Sage Split-Block Header",
+          "title": "Mon-Thu Kids Play Free Promo",
+          "captionNote": "Full-bleed timber play architecture above a Soft Sage Green offer block with a Crisp White day pill and bold phone booking CTA."
+        },
+        {
+          "id": "post-4",
+          "imagePath": "/brand/post-4.png",
+          "archetypeNumber": "04",
+          "archetype": "Photo-Backed 5-Star Review Split",
+          "title": "Verified Google Review Spotlight",
+          "captionNote": "Real plated cafe dish above a Deep Olive Slate testimonial block featuring Warm Sand 5-star icons, Sara L. quote, and Tempe address pill."
+        }
+      ],
+      "archetypes": [
+        {
+          "number": "01",
+          "name": "Sunlit Photo + Olive Slate Split",
+          "palette": ["#575D4E", "#EBE5DC", "#D2BD9D"],
+          "bestFor": "Core positioning, Montessori play sessions, venue introductions, and barista coffee moments."
+        },
+        {
+          "number": "02",
+          "name": "Soft Sage Split-Block Header",
+          "palette": ["#C6D0BA", "#575D4E", "#FFFFFF"],
+          "bestFor": "Mon-Thu Bring 2+ Friends offer, seasonal reminders, and midweek playdate invitations."
+        },
+        {
+          "number": "03",
+          "name": "Warm Oat Cream Framed Editorial",
+          "palette": ["#EBE5DC", "#575D4E", "#FFFFFF"],
+          "bestFor": "All-day brunch hero dishes, Shizuoka matcha, smoothies, and wholesome kids' meal spotlights."
+        },
+        {
+          "number": "04",
+          "name": "Photo-Backed 5-Star Review Split",
+          "palette": ["#575D4E", "#D2BD9D", "#EBE5DC"],
+          "bestFor": "Verified Google review highlights paired with real food or playroom photography."
+        },
+        {
+          "number": "05",
+          "name": "Warm Sand / Sage Promo Card",
+          "palette": ["#D2BD9D", "#C6D0BA", "#575D4E"],
+          "bestFor": "Friday-Saturday Family Dinners, Birthday Parties / Private Venue Hire, and holiday event dates."
+        }
+      ]
+    },
+    "voiceAndGuardrails": {
+      "sectionTitle": "Brand Voice, Guardrails & Verified Facts",
+      "sectionSubtitle": "Consistent tone and factual accuracy across every caption, reel cover, menu update, and customer reply.",
+      "voicePillars": [
+        {
+          "title": "Mum-Founded & Welcoming",
+          "description": "Warm, reassuring, and genuinely inclusive for parents, grandparents, carers, and anyone with little ones in their world."
+        },
+        {
+          "title": "Calm & Elevated Hospitality",
+          "description": "Highlight proper Inner West cafe craft, Shizuoka matcha, specialty coffee, and thoughtful Montessori design without sounding stiff."
+        },
+        {
+          "title": "Clear & Practical",
+          "description": "Make session times, $8 child entry, $20 adult minimum spend, and booking steps effortless for busy families planning their day."
+        },
+        {
+          "title": "Rooted in Tempe & Inner West",
+          "description": "Speak naturally to local families across Tempe, Marrickville, St Peters, Wolli Creek, Dulwich Hill, Arncliffe, and Rockdale."
+        }
+      ],
+      "dos": [
+        "Lead with real, natural-light photos of timber play spaces, brunch plates, matcha, and barista coffee.",
+        "Keep child photography candid using over-the-shoulder, back-of-head, or side-profile angles.",
+        "Anchor the logo in the top-left corner with clean margin across all social templates.",
+        "Write crisp, warm sentences with zero em-dashes and clear calls to book or visit 880 Princes Hwy, Tempe."
+      ],
+      "donts": [
+        "Never use flat text-only graphics or generic stock photos of noisy plastic playgrounds.",
+        "Never repeat the same hero photo within a monthly content batch.",
+        "Never use close-up front-facing photos of children's faces without explicit privacy clearance.",
+        "Never publish outdated event promos or conflicting closing and kitchen cut-off times."
+      ]
+    },
+    "feedbackPanel": {
+      "sectionTitle": "Collaborative Review & Request Edits",
+      "sectionSubtitle": "Use these three alignment check-in prompts to confirm details or request visual adjustments before the next monthly publishing batch.",
+      "recipientEmail": "info@gooddaysplaycafe.com.au",
+      "emailSubject": "Good Days Play Cafe - Brand Kit & Playbook Feedback",
+      "alignmentPrompts": [
+        {
+          "id": "hours-alignment",
+          "label": "1. Afternoon Play Session vs. Closing & Kitchen Cut-Off",
+          "question": "Please confirm how the 1:00-3:00 PM afternoon play session aligns with the 2:30 PM daytime closing time and 2:00 PM kitchen/coffee cut-off so website, Google listing, and social graphics match word for word.",
+          "placeholder": "e.g., Afternoon session runs 1:00-2:30 PM or stays open until 3:00 PM with kitchen/coffee last orders at 2:00 PM..."
+        },
+        {
+          "id": "events-schedule",
+          "label": "2. Upcoming Event Schedule & Seasonal Promos",
+          "question": "Share confirmed dates and details for upcoming Dec/Jan or seasonal events (plus any Friday-Saturday dinner specials) to replace stale November event promos.",
+          "placeholder": "e.g., School holiday workshops, festive trading hours, or new dinner menu items to spotlight..."
+        },
+        {
+          "id": "brand-preferences",
+          "label": "3. Visual Templates, Menu Spotlights & Photo Preferences",
+          "question": "Let us know any tweaks to the 5 layout archetypes, favourite brunch or matcha dishes to feature next, or tone preferences before locking the next monthly batch.",
+          "placeholder": "e.g., Love the Oat Cream brunch frame; please feature Shizuoka matcha and Friday dinners next month..."
+        }
+      ]
+    }
+  }
+}
