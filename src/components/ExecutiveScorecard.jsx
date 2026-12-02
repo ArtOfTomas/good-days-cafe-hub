@@ -132,8 +132,8 @@ export default function ExecutiveScorecard({ scorecard }) {
             </span>
           </div>
 
-          <div className="mt-4 flex flex-wrap items-baseline gap-2 tabular-nums">
-            <span className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+          <div className="mt-4 flex items-baseline gap-1.5 tabular-nums">
+            <span className="text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl">
               {benchmark?.displayScore ?? benchmark?.score}
             </span>
             {benchmark?.maxScore != null ? (

@@ -45,11 +45,12 @@
     "benchmark": {
       "label": "Local Competitor Benchmark",
       "code": "Z",
-      "displayScore": "#1.1–#3.0",
-      "unitLabel": "Avg. Rank",
+      "score": 75,
+      "displayScore": "75+",
+      "maxScore": 100,
       "status": "neutral",
-      "badge": "Top Maps Rivals Avg. Rank",
-      "summary": "Leading Inner West play cafes (Miniversal Kids Cafe #1.1, Twinkle Kids Cafe #2.8, Vitaland Kids Cafe Alexandria #3.0) hold wide-radius Top-3 Map Pack coverage."
+      "badge": "Inner West Play Cafe Leaders",
+      "summary": "Top Maps rivals average #1.1–#3.0 across the grid (Miniversal Kids Cafe #1.1, Twinkle Kids Cafe #2.8, Vitaland Kids Cafe Alexandria #3.0) with wide-radius Top-3 Map Pack coverage."
     },
     "target": {
       "label": "90-Day Target Score",
@@ -67,7 +68,7 @@
         "currentValue": 51,
         "currentDisplay": "51 / 100",
         "sublabel": "Foundation 45 / 100 · Visibility 57 / 100",
-        "benchmarkDisplay": "Inner West Play & Family Leaders",
+        "benchmarkDisplay": "75+ / 100 (Inner West Play Cafe Leaders)",
         "targetDisplay": "75+ / 100",
         "status": "warning"
       },
