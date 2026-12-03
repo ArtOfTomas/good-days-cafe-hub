@@ -24,10 +24,17 @@ function normalizeLoomUrl(url) {
 export default function ExecutiveHeader({ meta, client, activeMode = 'seo', onPrint }) {
   const loomSrc = normalizeLoomUrl(client?.loomEmbedUrl)
   const isBrandMode = activeMode === 'brand'
+  const isProgressMode = activeMode === 'progress'
   const badgeText = isBrandMode
     ? meta?.brandReportTitle || 'Brand Book & Social Playbook'
-    : meta?.seoReportTitle || 'Local SEO & AI Visibility Growth Brief'
-  const printButtonText = isBrandMode ? 'Export Brand Kit PDF' : 'Export PDF / Print Brief'
+    : isProgressMode
+      ? meta?.progressReportTitle || 'Monthly Sprint & Execution Tracker'
+      : meta?.seoReportTitle || 'Local SEO & AI Visibility Growth Brief'
+  const printButtonText = isBrandMode
+    ? 'Export Brand Kit PDF'
+    : isProgressMode
+      ? 'Export Sprint PDF'
+      : 'Export PDF / Print Brief'
 
   return (
     <header

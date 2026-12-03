@@ -4,11 +4,13 @@
     "hubName": "Client Growth Hub",
     "seoReportTitle": "Local SEO & AI Visibility Growth Brief",
     "brandReportTitle": "Brand Book & Social Playbook",
+    "progressReportTitle": "Monthly Sprint & Execution Tracker",
     "agencyName": "Local SEO & Brand Growth Hub",
     "agencyTagline": "Tempe & Inner West Growth Portal",
     "preparedForLabel": "Prepared exclusively for",
     "footerText": "Local SEO & Brand Growth Hub — Prepared for Good Days Play Cafe",
     "brandFooterText": "Local SEO & Brand Growth Hub · Prepared for Good Days Play Cafe",
+    "progressFooterText": "Local SEO & Brand Growth Hub · Prepared for Good Days Play Cafe",
     "confidentialNote": "Private Client Hub · Verified BrightLocal Audit & Brand Guidelines"
   },
   "client": {
@@ -814,6 +816,105 @@
           "placeholder": "e.g., Love the Oat Cream brunch frame; please feature Shizuoka matcha and Friday dinners next month..."
         }
       ]
+    }
+  },
+  "monthlySprint": {
+    "title": "Month 1 Execution Sprint",
+    "subtitle": "Operational Sync, Menu Linking & GBP Foundations",
+    "lastUpdated": "Dec 4, 2026",
+    "weeks": [
+      {
+        "id": "week-1",
+        "weekLabel": "Week 1",
+        "title": "Audit, Brand Alignment & Operational Sync",
+        "tasks": [
+          {
+            "id": "w1-t1",
+            "title": "Complete Local Search, Competitor & Visibility Audit",
+            "status": "completed"
+          },
+          {
+            "id": "w1-t2",
+            "title": "Deliver Brand Kit & 4:5 Social Playbook",
+            "status": "completed"
+          },
+          {
+            "id": "w1-t3",
+            "title": "Confirm afternoon play session (1-3 PM) vs. 2:30 PM closing / 2:00 PM kitchen cut-off and Dec/Jan event schedule",
+            "status": "waiting-on-client"
+          }
+        ]
+      },
+      {
+        "id": "week-2",
+        "weekLabel": "Week 2",
+        "title": "Website Quick Wins & Social Access",
+        "tasks": [
+          {
+            "id": "w2-t1",
+            "title": "Confirm Meta Business Suite access for @gooddays_playcafe unified publishing",
+            "status": "waiting-on-client"
+          },
+          {
+            "id": "w2-t2",
+            "title": "Replace stale November event promos with live seasonal, dinner, and play-session messaging",
+            "status": "in-progress"
+          },
+          {
+            "id": "w2-t3",
+            "title": "Add official Facebook link to the website footer and deploy UTM tracking on GBP booking links",
+            "status": "upcoming"
+          }
+        ]
+      },
+      {
+        "id": "week-3",
+        "weekLabel": "Week 3",
+        "title": "Menu Indexing & GBP Category Repair",
+        "tasks": [
+          {
+            "id": "w3-t1",
+            "title": "Add unique meta descriptions and direct homepage links to all 49 menu pages",
+            "status": "upcoming"
+          },
+          {
+            "id": "w3-t2",
+            "title": "Add \"Children's cafe\" Google Business Profile category alignment and structured services",
+            "status": "upcoming"
+          },
+          {
+            "id": "w3-t3",
+            "title": "Deploy LocalBusiness & FAQ schema covering ages 0-6 Montessori play, brunch, and family dinners",
+            "status": "upcoming"
+          }
+        ]
+      },
+      {
+        "id": "week-4",
+        "weekLabel": "Week 4",
+        "title": "Homepage Copy, Citations & Month 1 Review",
+        "tasks": [
+          {
+            "id": "w4-t1",
+            "title": "Structure homepage copy around Tempe Montessori play, proper brunch, Shizuoka matcha, and Fri-Sat dinners",
+            "status": "upcoming"
+          },
+          {
+            "id": "w4-t2",
+            "title": "Begin core Australian directory citation cleanup (880 Princes Hwy, Tempe NSW 2044 / (02) 7813 7571)",
+            "status": "upcoming"
+          },
+          {
+            "id": "w4-t3",
+            "title": "Month 1 Progress Check-in & Month 2 Sprint Planning",
+            "status": "upcoming"
+          }
+        ]
+      }
+    ],
+    "socialSchedulePlaceholder": {
+      "title": "Social Content Schedule (Coming Soon)",
+      "note": "Once Instagram and Facebook publishing access is connected, your upcoming 4:5 posts, captions, and publish dates will appear live right here for one-click review."
     }
   }
 }

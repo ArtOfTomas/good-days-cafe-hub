@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { BarChart3, Palette } from 'lucide-react'
+import { BarChart3, ListChecks, Palette } from 'lucide-react'
 import clientData from './data/clientData.json'
 import ExecutiveHeader from './components/ExecutiveHeader'
 import ExecutiveScorecard from './components/ExecutiveScorecard'
@@ -8,6 +8,7 @@ import DiagnosticAudit from './components/DiagnosticAudit'
 import StrategyExplorer from './components/StrategyExplorer'
 import MonthlyKpiFooter from './components/MonthlyKpiFooter'
 import BrandKitPlaybook from './components/BrandKitPlaybook'
+import LiveProgressTracker from './components/LiveProgressTracker'
 
 const SEO_QUICK_NAV = [
   { href: '#scorecard', label: '01 · Scorecard' },
@@ -25,6 +26,12 @@ const BRAND_QUICK_NAV = [
   { href: '#brand-feedback', label: '05 · Voice & Feedback' },
 ]
 
+const PROGRESS_QUICK_NAV = [
+  { href: '#sprint-overview', label: '01 · Sprint Overview' },
+  { href: '#action-board', label: '02 · 4-Week Action Board' },
+  { href: '#social-schedule', label: '03 · Social Schedule' },
+]
+
 export default function App() {
   const [activeMode, setActiveMode] = useState('seo')
 
@@ -37,11 +44,18 @@ export default function App() {
     strategy,
     monthlyKpis,
     brandKit,
+    monthlySprint,
   } = clientData
+
+  const waitingOnClientCount = (monthlySprint?.weeks || [])
+    .flatMap((week) => week.tasks || [])
+    .filter((task) => task.status === 'waiting-on-client').length
 
   useEffect(() => {
     if (activeMode === 'brand') {
-      document.title = `${client?.shortName || 'Good Days Play Cafe'} — Brand Kit & Playbook`
+      document.title = `${client?.shortName || 'Good Days Play Cafe'} · Brand Kit & Playbook`
+    } else if (activeMode === 'progress') {
+      document.title = `${client?.shortName || 'Good Days Play Cafe'} · Live Progress`
     } else if (meta?.documentTitle) {
       document.title = meta.documentTitle
     }
@@ -52,7 +66,11 @@ export default function App() {
   }
 
   const isBrandMode = activeMode === 'brand'
-  const quickNavItems = isBrandMode ? BRAND_QUICK_NAV : SEO_QUICK_NAV
+  const quickNavItems = isBrandMode
+    ? BRAND_QUICK_NAV
+    : activeMode === 'progress'
+      ? PROGRESS_QUICK_NAV
+      : SEO_QUICK_NAV
 
   return (
     <div
@@ -80,12 +98,13 @@ export default function App() {
           <div
             role="tablist"
             aria-label="Client Growth Hub Mode Switcher"
-            className={`grid grid-cols-1 gap-2 rounded-xl border p-1.5 sm:grid-cols-2 ${
+            className={`grid grid-cols-1 gap-2 rounded-xl border p-1.5 sm:grid-cols-3 ${
               isBrandMode
                 ? 'border-[#D2BD9D]/70 bg-white/75'
                 : 'border-slate-200 bg-slate-100/90'
             }`}
           >
+            {/* Tab 1: SEO & AI Growth */}
             <button
               type="button"
               role="tab"
@@ -107,15 +126,16 @@ export default function App() {
                   SEO &amp; AI Growth
                 </div>
                 <div
-                  className={`hidden text-[11px] sm:block ${
+                  className={`hidden truncate text-[11px] lg:block ${
                     activeMode === 'seo' ? 'text-slate-300' : 'text-slate-500'
                   }`}
                 >
-                  5-Section Visibility Audit, Local Grid &amp; 90-Day Roadmap
+                  Visibility Audit, Local Grid &amp; 90-Day Plan
                 </div>
               </div>
             </button>
 
+            {/* Tab 2: Brand Kit & Playbook */}
             <button
               type="button"
               role="tab"
@@ -137,11 +157,54 @@ export default function App() {
                   Brand Kit &amp; Playbook
                 </div>
                 <div
-                  className={`hidden text-[11px] sm:block ${
+                  className={`hidden truncate text-[11px] lg:block ${
                     activeMode === 'brand' ? 'text-[#EBE5DC]/80' : 'text-slate-500'
                   }`}
                 >
-                  Interactive Brand Book, Palette, Typography &amp; Social Templates
+                  Brand Book, Palette &amp; Social Templates
+                </div>
+              </div>
+            </button>
+
+            {/* Tab 3: Live Progress */}
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeMode === 'progress'}
+              onClick={() => setActiveMode('progress')}
+              className={`flex cursor-pointer items-center justify-center gap-2.5 rounded-lg px-4 py-2.5 text-left transition ${
+                activeMode === 'progress'
+                  ? 'bg-slate-900 text-white shadow-xs'
+                  : 'text-slate-600 hover:bg-white/80 hover:text-slate-900'
+              }`}
+            >
+              <ListChecks
+                className={`h-4 w-4 shrink-0 ${
+                  activeMode === 'progress' ? 'text-emerald-400' : 'text-slate-500'
+                }`}
+              />
+              <div className="min-w-0">
+                <div className="flex items-center gap-1.5 text-sm font-bold leading-tight">
+                  <span>Live Progress</span>
+                  {waitingOnClientCount > 0 && (
+                    <span
+                      className={`inline-flex items-center rounded-full px-1.5 py-0.5 text-[10px] font-bold tabular-nums ${
+                        activeMode === 'progress'
+                          ? 'bg-amber-400/20 text-amber-300 ring-1 ring-amber-400/40'
+                          : 'bg-amber-100 text-amber-800'
+                      }`}
+                      title={`${waitingOnClientCount} items waiting on your confirmation`}
+                    >
+                      {waitingOnClientCount}
+                    </span>
+                  )}
+                </div>
+                <div
+                  className={`hidden truncate text-[11px] lg:block ${
+                    activeMode === 'progress' ? 'text-slate-300' : 'text-slate-500'
+                  }`}
+                >
+                  Monthly Sprint &amp; Execution Tracker
                 </div>
               </div>
             </button>
@@ -191,12 +254,18 @@ export default function App() {
             client={client}
           />
         </>
-      ) : (
+      ) : activeMode === 'brand' ? (
         <BrandKitPlaybook
           brandKit={brandKit}
           client={client}
           meta={meta}
           onPrint={handlePrint}
+        />
+      ) : (
+        <LiveProgressTracker
+          monthlySprint={monthlySprint}
+          client={client}
+          meta={meta}
         />
       )}
     </div>
