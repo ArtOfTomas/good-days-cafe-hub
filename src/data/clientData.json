@@ -31,6 +31,12 @@
     "reviewCount": 240,
     "loomEmbedUrl": ""
   },
+  "resources": {
+    "introVideoUrl": "https://www.youtube-nocookie.com/embed/sa-XaJzIKyY?rel=0",
+    "clientFolderUrl": "https://drive.google.com/drive/folders/1N7BzCzJIxXYRSrbxfQxAs3QyKakHVkpU?usp=drive_link",
+    "videoTitle": "Welcome Walkthrough: Your Growth Hub & Next Steps",
+    "folderButtonLabel": "Open Your Brand & Posts Folder"
+  },
   "scorecard": {
     "sectionTitle": "Executive Visibility Scorecard",
     "sectionSubtitle": "Where Good Days Play Cafe stands today (X), what top Inner West Maps rivals achieve (Z), and our 90-day growth target (Y).",

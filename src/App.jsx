@@ -9,6 +9,7 @@ import StrategyExplorer from './components/StrategyExplorer'
 import MonthlyKpiFooter from './components/MonthlyKpiFooter'
 import BrandKitPlaybook from './components/BrandKitPlaybook'
 import LiveProgressTracker from './components/LiveProgressTracker'
+import ClientResourcesBar from './components/ClientResourcesBar'
 
 const SEO_QUICK_NAV = [
   { href: '#scorecard', label: '01 · Scorecard' },
@@ -38,6 +39,7 @@ export default function App() {
   const {
     meta,
     client,
+    resources,
     scorecard,
     visualProof,
     diagnosticAudit,
@@ -85,6 +87,9 @@ export default function App() {
         activeMode={activeMode}
         onPrint={handlePrint}
       />
+
+      {/* Persistent Walkthrough Video & Client Resources Bar (stays mounted across all 3 tabs) */}
+      <ClientResourcesBar resources={resources} isBrandMode={isBrandMode} />
 
       {/* Top-Level Mode Switcher right below the Client Header (hidden in print) */}
       <div
